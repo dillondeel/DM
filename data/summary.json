@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T22:25:03Z",
+  "generated_at": "2026-11-28T21:27:29Z",
   "source": "https://defensemetrics.io (Airtable)",
   "total_rounds": 411,
   "totals_by_year": {
@@ -338,9 +338,9 @@
         "recent_rounds": [],
         "top_rounds": [],
         "prev_period": {
-          "total_funding": 1183800000,
-          "number_of_deals": 10,
-          "average_deal_size": 118380000
+          "total_funding": 1152800000,
+          "number_of_deals": 9,
+          "average_deal_size": 128088888
         },
         "pct_change": {
           "funding": -100,
@@ -349,9 +349,9 @@
         }
       },
       "6m": {
-        "total_funding": 1183800000,
-        "number_of_deals": 10,
-        "average_deal_size": 118380000,
+        "total_funding": 1152800000,
+        "number_of_deals": 9,
+        "average_deal_size": 128088888,
         "recent_rounds": [
           {
             "company": "Comand AI",
@@ -406,12 +406,6 @@
             "stage": "Series D",
             "amount": 500000000,
             "date": "2026-06-02"
-          },
-          {
-            "company": "Airis Labs",
-            "stage": "Series B",
-            "amount": 31000000,
-            "date": "2026-05-31"
           }
         ],
         "top_rounds": [
@@ -446,12 +440,6 @@
             "date": "2026-06-17"
           },
           {
-            "company": "Airis Labs",
-            "stage": "Series B",
-            "amount": 31000000,
-            "date": "2026-05-31"
-          },
-          {
             "company": "Powerus",
             "stage": "Strategic",
             "amount": 30000000,
@@ -477,14 +465,14 @@
           }
         ],
         "prev_period": {
-          "total_funding": 12891800000,
-          "number_of_deals": 59,
-          "average_deal_size": 218505084
+          "total_funding": 12922800000,
+          "number_of_deals": 60,
+          "average_deal_size": 215380000
         },
         "pct_change": {
           "funding": -91,
-          "deals": -83,
-          "avg": -46
+          "deals": -85,
+          "avg": -41
         }
       },
       "1y": {
