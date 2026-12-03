@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T12:04:03Z",
+  "generated_at": "2026-12-03T16:10:02Z",
   "source": "https://defensemetrics.io (Airtable)",
   "total_rounds": 411,
   "totals_by_year": {
@@ -338,9 +338,9 @@
         "recent_rounds": [],
         "top_rounds": [],
         "prev_period": {
-          "total_funding": 341000000,
-          "number_of_deals": 5,
-          "average_deal_size": 68200000
+          "total_funding": 141000000,
+          "number_of_deals": 4,
+          "average_deal_size": 35250000
         },
         "pct_change": {
           "funding": -100,
@@ -349,9 +349,9 @@
         }
       },
       "6m": {
-        "total_funding": 341000000,
-        "number_of_deals": 5,
-        "average_deal_size": 68200000,
+        "total_funding": 141000000,
+        "number_of_deals": 4,
+        "average_deal_size": 35250000,
         "recent_rounds": [
           {
             "company": "Comand AI",
@@ -376,21 +376,9 @@
             "stage": "Undisclosed",
             "amount": 54000000,
             "date": "2026-06-08"
-          },
-          {
-            "company": "Allen Control Systems",
-            "stage": "Series B",
-            "amount": 200000000,
-            "date": "2026-06-05"
           }
         ],
         "top_rounds": [
-          {
-            "company": "Allen Control Systems",
-            "stage": "Series B",
-            "amount": 200000000,
-            "date": "2026-06-05"
-          },
           {
             "company": "Alta Ares",
             "stage": "Undisclosed",
@@ -417,14 +405,14 @@
           }
         ],
         "prev_period": {
-          "total_funding": 13384600000,
-          "number_of_deals": 63,
-          "average_deal_size": 212453968
+          "total_funding": 13584600000,
+          "number_of_deals": 64,
+          "average_deal_size": 212259375
         },
         "pct_change": {
-          "funding": -97,
-          "deals": -92,
-          "avg": -68
+          "funding": -99,
+          "deals": -94,
+          "avg": -83
         }
       },
       "1y": {
