@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T21:38:31Z",
+  "generated_at": "2026-12-06T21:34:00Z",
   "source": "https://defensemetrics.io (Airtable)",
   "total_rounds": 411,
   "totals_by_year": {
@@ -338,9 +338,9 @@
         "recent_rounds": [],
         "top_rounds": [],
         "prev_period": {
-          "total_funding": 141000000,
-          "number_of_deals": 4,
-          "average_deal_size": 35250000
+          "total_funding": 87000000,
+          "number_of_deals": 3,
+          "average_deal_size": 29000000
         },
         "pct_change": {
           "funding": -100,
@@ -349,9 +349,9 @@
         }
       },
       "6m": {
-        "total_funding": 141000000,
-        "number_of_deals": 4,
-        "average_deal_size": 35250000,
+        "total_funding": 87000000,
+        "number_of_deals": 3,
+        "average_deal_size": 29000000,
         "recent_rounds": [
           {
             "company": "Comand AI",
@@ -370,21 +370,9 @@
             "stage": "Seed",
             "amount": 25000000,
             "date": "2026-06-16"
-          },
-          {
-            "company": "Alta Ares",
-            "stage": "Undisclosed",
-            "amount": 54000000,
-            "date": "2026-06-08"
           }
         ],
         "top_rounds": [
-          {
-            "company": "Alta Ares",
-            "stage": "Undisclosed",
-            "amount": 54000000,
-            "date": "2026-06-08"
-          },
           {
             "company": "Comand AI",
             "stage": "Series A",
@@ -405,20 +393,20 @@
           }
         ],
         "prev_period": {
-          "total_funding": 13560600000,
+          "total_funding": 13554600000,
           "number_of_deals": 63,
-          "average_deal_size": 215247619
+          "average_deal_size": 215152380
         },
         "pct_change": {
           "funding": -99,
-          "deals": -94,
-          "avg": -84
+          "deals": -95,
+          "avg": -87
         }
       },
       "1y": {
-        "total_funding": 14075600000,
-        "number_of_deals": 69,
-        "average_deal_size": 203994202,
+        "total_funding": 13725600000,
+        "number_of_deals": 68,
+        "average_deal_size": 201847058,
         "recent_rounds": [
           {
             "company": "Comand AI",
@@ -513,12 +501,6 @@
             "date": "2026-06-02"
           },
           {
-            "company": "Castelion",
-            "stage": "Series B",
-            "amount": 350000000,
-            "date": "2025-12-05"
-          },
-          {
             "company": "Mach Industries",
             "stage": "Series C",
             "amount": 300000000,
@@ -541,17 +523,23 @@
             "stage": "Series C",
             "amount": 270000000,
             "date": "2026-02-02"
+          },
+          {
+            "company": "Armada",
+            "stage": "Series B",
+            "amount": 230000000,
+            "date": "2026-05-19"
           }
         ],
         "prev_period": {
-          "total_funding": 11935161656,
+          "total_funding": 12264601656,
           "number_of_deals": 131,
-          "average_deal_size": 91108104
+          "average_deal_size": 93622913
         },
         "pct_change": {
-          "funding": 18,
-          "deals": -47,
-          "avg": 124
+          "funding": 12,
+          "deals": -48,
+          "avg": 116
         }
       }
     },
