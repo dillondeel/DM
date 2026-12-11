@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T04:48:07Z",
+  "generated_at": "2026-12-11T06:52:35Z",
   "source": "https://defensemetrics.io (Airtable)",
   "total_rounds": 411,
   "totals_by_year": {
@@ -404,9 +404,9 @@
         }
       },
       "1y": {
-        "total_funding": 13701600000,
-        "number_of_deals": 67,
-        "average_deal_size": 204501492,
+        "total_funding": 13641600000,
+        "number_of_deals": 66,
+        "average_deal_size": 206690909,
         "recent_rounds": [
           {
             "company": "Comand AI",
@@ -532,14 +532,14 @@
           }
         ],
         "prev_period": {
-          "total_funding": 12288601656,
-          "number_of_deals": 132,
-          "average_deal_size": 93095467
+          "total_funding": 12348601656,
+          "number_of_deals": 133,
+          "average_deal_size": 92846628
         },
         "pct_change": {
-          "funding": 11,
-          "deals": -49,
-          "avg": 120
+          "funding": 10,
+          "deals": -50,
+          "avg": 123
         }
       }
     },
