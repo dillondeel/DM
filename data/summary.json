@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T05:25:55Z",
+  "generated_at": "2026-12-14T04:43:13Z",
   "source": "https://defensemetrics.io (Airtable)",
   "total_rounds": 411,
   "totals_by_year": {
@@ -338,9 +338,9 @@
         "recent_rounds": [],
         "top_rounds": [],
         "prev_period": {
-          "total_funding": 87000000,
-          "number_of_deals": 3,
-          "average_deal_size": 29000000
+          "total_funding": 62000000,
+          "number_of_deals": 2,
+          "average_deal_size": 31000000
         },
         "pct_change": {
           "funding": -100,
@@ -349,9 +349,9 @@
         }
       },
       "6m": {
-        "total_funding": 87000000,
-        "number_of_deals": 3,
-        "average_deal_size": 29000000,
+        "total_funding": 62000000,
+        "number_of_deals": 2,
+        "average_deal_size": 31000000,
         "recent_rounds": [
           {
             "company": "Comand AI",
@@ -364,12 +364,6 @@
             "stage": "Strategic",
             "amount": 30000000,
             "date": "2026-06-17"
-          },
-          {
-            "company": "Traysar",
-            "stage": "Seed",
-            "amount": 25000000,
-            "date": "2026-06-16"
           }
         ],
         "top_rounds": [
@@ -384,23 +378,17 @@
             "stage": "Strategic",
             "amount": 30000000,
             "date": "2026-06-17"
-          },
-          {
-            "company": "Traysar",
-            "stage": "Seed",
-            "amount": 25000000,
-            "date": "2026-06-16"
           }
         ],
         "prev_period": {
-          "total_funding": 13554600000,
-          "number_of_deals": 63,
-          "average_deal_size": 215152380
+          "total_funding": 13579600000,
+          "number_of_deals": 64,
+          "average_deal_size": 212181250
         },
         "pct_change": {
-          "funding": -99,
-          "deals": -95,
-          "avg": -87
+          "funding": -100,
+          "deals": -97,
+          "avg": -85
         }
       },
       "1y": {
