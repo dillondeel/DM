@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T21:58:21Z",
+  "generated_at": "2026-12-17T18:45:29Z",
   "source": "https://defensemetrics.io (Airtable)",
   "total_rounds": 411,
   "totals_by_year": {
@@ -494,14 +494,14 @@
           }
         ],
         "prev_period": {
-          "total_funding": 12272401656,
-          "number_of_deals": 129,
-          "average_deal_size": 95134896
+          "total_funding": 12263601656,
+          "number_of_deals": 128,
+          "average_deal_size": 95809387
         },
         "pct_change": {
           "funding": 11,
-          "deals": -49,
-          "avg": 117
+          "deals": -48,
+          "avg": 116
         }
       }
     },
